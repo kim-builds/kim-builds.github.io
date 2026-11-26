@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>Terms and Conditions – Personal Volvo Data App</title>
+  <style>body { font-family: system-ui, sans-serif; max-width: 720px; margin: 60px auto; padding: 0 20px; line-height: 1.5; }</style>
+</head>
+<body>
+  <h1>Terms and Conditions</h1>
+  <p><em>Last updated: November 25, 2026</em></p>
+
+  <h2>About this application</h2>
+  <p>This is a private, non-commercial application written and run by its owner, YOUR NAME. Its only purpose is to read data
+  from the owner's own Volvo vehicle through the Volvo Cars developer APIs and save it on the owner's personal computer.
+  It is not offered, sold or distributed to anyone else.</p>
+
+  <h2>Who may use it</h2>
+  <p>Only the owner, with their own Volvo ID and their own vehicle. No other users are invited or supported.</p>
+
+  <h2>Data and privacy</h2>
+  <ul>
+    <li>The app requests read-only access to vehicle data such as odometer, fuel or battery level, lock and door status,
+    diagnostics and location.</li>
+    <li>Data is stored only on the owner's personal computer. It is not sent to, shared with or sold to any third party,
+    and no other servers are involved.</li>
+    <li>Access tokens and credentials are kept in the operating system's secure storage.</li>
+    <li>Access can be revoked at any time by removing the app's consent from the Volvo ID account, or by deleting the
+    stored credentials from the app.</li>
+  </ul>
+
+  <h2>No warranty</h2>
+  <p>The app is provided as-is for personal use. It is not affiliated with or endorsed by Volvo Cars.</p>
+
+  <h2>Contact</h2>
+  <p>YOUR EMAIL ADDRESS</p>
+</body>
+</html>
